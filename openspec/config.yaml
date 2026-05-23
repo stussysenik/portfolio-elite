@@ -1,0 +1,6 @@
+schema: openspec-change-v1
+project: portfolio-elite
+created: 2026-05-23
+status: in-progress
+phase: implementation
+focus: process-diagram + bits-ui-integration + xstate-effect-unocss-stack

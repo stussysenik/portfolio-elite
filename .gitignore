@@ -1,0 +1,38 @@
+# Elixir / Phoenix
+backend/_build/
+backend/deps/
+backend/.elixir_ls/
+backend/erl_crash.dump
+backend/*.ez
+backend/*.beam
+backend/config/*.secret.exs
+
+# Node / SvelteKit
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.svelte-kit/
+frontend/vite.config.ts.timestamp-*
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ReScript build artifacts
+frontend/lib/bs/
+frontend/lib/ocaml/
+*.cmi
+*.cmj
+*.cmt
+*.ast
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo

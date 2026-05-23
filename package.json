@@ -1,0 +1,11 @@
+{
+  "name": "portfolio-elite",
+  "private": true,
+  "scripts": {
+    "dev": "bash dev.sh",
+    "dev:fe": "cd frontend && npm run dev",
+    "dev:be": "cd backend && mix phx.server",
+    "build": "cd frontend && npm run build",
+    "setup": "cd backend && mix deps.get && mix ecto.create && mix ecto.migrate && mix run priv/repo/seeds.exs && cd ../frontend && npm install"
+  }
+}
