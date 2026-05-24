@@ -56,6 +56,7 @@
 
   let path = $state("/")
   let page = $derived(path.split("?")[0])
+  let blogSlug = $derived(page.startsWith("/blog/") ? page.replace("/blog/", "") : null)
 
   // Listen for popstate
   if (typeof window !== "undefined") {
@@ -91,8 +92,8 @@
     {:else if page === "/cv"}
       <CvSection profile={cvData.data.profile} entries={cvData.data.entries} sections={cvData.data.sections} />
 
-    {:else if page === "/blog"}
-      <BlogSection posts={blogData.data} />
+    {:else if page === "/blog" || blogSlug}
+      <BlogSection posts={blogData.data} path={path} />
 
     {:else if page === "/terminal"}
       <TerminalSection />

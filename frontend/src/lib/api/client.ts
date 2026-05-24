@@ -1,5 +1,6 @@
-// API client — fetches data from Phoenix backend at /api/*
+// API client — fetches data from backend at /api/*
 // In dev, Vite proxies /api to localhost:4000
+import { Schema, Either, ParseResult } from "effect"
 
 const BASE = "/api"
 
@@ -7,6 +8,12 @@ async function fetchJSON<T>(url: string): Promise<T> {
   const res = await fetch(url)
   if (!res.ok) throw new Error(`API ${res.status}: ${res.statusText}`)
   return res.json() as Promise<T>
+}
+
+export function validateWith<T>(schema: Schema.Schema<T>, data: unknown): T {
+  const result = Schema.decodeUnknownEither(schema)(data) as Either.Either<T, ParseResult.ParseError>
+  if (Either.isRight(result)) return result.right
+  throw new Error(`Validation failed: ${String(result.left)}`)
 }
 
 // ── Types ──

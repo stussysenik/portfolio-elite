@@ -123,12 +123,14 @@ export const blogStore = createAsyncStore(async () => {
   return posts.map((p) => ({
     slug: p.slug,
     title: p.title,
-    excerpt: p.excerpt,
-    publishedAt: p.published_at,
+    date: p.published_at,
     tags: p.tags || [],
+    excerpt: p.excerpt,
     coverImage: p.cover_image,
+    content: "",
+    readingTime: 1,
   }))
-}, [])
+}, [] as { slug: string; title: string; date: string; tags: string[]; excerpt: string; coverImage: string; content: string; readingTime: number }[])
 
 export const galleryStore = createAsyncStore(async () => {
   const { items } = await api.gallery()

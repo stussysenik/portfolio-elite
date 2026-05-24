@@ -2,8 +2,8 @@ import Config
 
 config :portfolio, Portfolio.Repo,
   database: "portfolio_elite_dev",
-  username: "postgres",
-  password: "postgres",
+  username: "senik",
+  password: "senik",
   hostname: "localhost",
   pool_size: 10
 

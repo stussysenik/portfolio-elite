@@ -1,0 +1,73 @@
+.prose-ink {
+  color: oklch(0.12 0.01 95);
+  max-width: none;
+  font-family: 'Satoshi', system-ui, sans-serif;
+}
+.prose-ink h1,
+.prose-ink h2,
+.prose-ink h3 {
+  font-family: 'Bricolage Grotesque', system-ui, sans-serif;
+}
+.prose-ink h1 { font-size: 2.25rem; font-weight: 800; margin-bottom: 1.5rem; }
+.prose-ink h2 { font-size: 1.75rem; font-weight: 700; margin-top: 2.5rem; margin-bottom: 1rem; }
+.prose-ink h3 { font-size: 1.25rem; font-weight: 600; margin-top: 2rem; margin-bottom: 0.75rem; }
+.prose-ink p { margin-bottom: 1.25rem; line-height: 1.7; }
+.prose-ink a { color: oklch(0.52 0.18 22); }
+.prose-ink blockquote {
+  border-left: 2px solid oklch(0.52 0.18 22);
+  padding-left: 1.5rem;
+  margin-left: 0;
+  color: oklch(0.5 0.01 95);
+  font-style: italic;
+}
+.prose-ink code {
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+  font-size: 0.875em;
+  background: oklch(0.96 0.003 95);
+  padding: 0.15em 0.35em;
+  border-radius: 0;
+}
+.prose-ink pre {
+  background: oklch(0.12 0.01 95);
+  color: oklch(0.985 0.003 95);
+  padding: 1.25rem;
+  overflow-x: auto;
+  font-size: 0.875rem;
+  margin-bottom: 1.5rem;
+}
+.prose-ink pre code {
+  background: none;
+  padding: 0;
+  color: inherit;
+  font-size: inherit;
+}
+.prose-ink ul, .prose-ink ol {
+  margin-bottom: 1.25rem;
+  padding-left: 1.5rem;
+}
+.prose-ink li { margin-bottom: 0.5rem; }
+.prose-ink hr {
+  border: none;
+  border-top: 1px solid oklch(0.88 0.005 95);
+  margin: 2rem 0;
+}
+.prose-ink .katex { font-size: 1.1em; }
+.prose-ink .katex-display { margin: 1.5rem 0; }
+.prose-ink .katex-display > .katex { color: oklch(0.12 0.01 95); }
+.prose-ink .katex .mord.text { font-family: 'JetBrains Mono', 'Fira Code', monospace; }
+.prose-ink .hljs { background: transparent; color: oklch(0.89 0.01 95); }
+.prose-ink .hljs-keyword { color: oklch(0.52 0.18 22); }
+.prose-ink .hljs-string { color: oklch(0.6 0.12 45); }
+.prose-ink .hljs-number { color: oklch(0.55 0.12 60); }
+.prose-ink .hljs-comment { color: oklch(0.55 0.005 95); font-style: italic; }
+.prose-ink .hljs-function { color: oklch(0.65 0.08 85); }
+.prose-ink .hljs-title { color: oklch(0.65 0.08 85); }
+.prose-ink .hljs-title.class_ { color: oklch(0.6 0.12 45); }
+.prose-ink .hljs-params { color: oklch(0.82 0.01 95); }
+.prose-ink .hljs-built_in { color: oklch(0.52 0.18 22); }
+.prose-ink .hljs-type { color: oklch(0.6 0.12 45); }
+.prose-ink .hljs-literal { color: oklch(0.52 0.18 22); }
+.prose-ink .hljs-attr { color: oklch(0.6 0.12 45); }
+.prose-ink .hljs-variable { color: oklch(0.82 0.01 95); }
+.prose-ink .hljs-property { color: oklch(0.82 0.01 95); }
+.prose-ink .hljs-punctuation { color: oklch(0.55 0.005 95); }

@@ -1,3 +1,7 @@
+---
+title: About
+---
+
 ## We are Stüssy Senik
 
 An independent brands and design communication agency based in New York City. Founded on the belief that the most enduring brands are built at the intersection of **cultural intelligence** and **technical precision**.
@@ -27,4 +31,4 @@ Our process is transparent, iterative, and deeply collaborative. We believe the 
 
 We've partnered with technology companies, cultural institutions, academic labs, and venture-backed startups across North America and Europe. Our work spans brand strategy, product design, and digital experience.
 
-*Interested in working together?* [Get in touch →](/gifts)
+*Interested in working together?* [Get in touch :point_right:](/gifts)

@@ -1,9 +1,7 @@
 <script lang="ts">
   import Section from "$lib/components/Section.svelte"
   import Markdown from "$lib/components/Markdown.svelte"
-
-  // Import markdown content via Vite raw import
-  import aboutRaw from "../../content/about.md?raw"
+  import content from "../../../.tmp/content.json"
 
   interface Props {
     title?: string
@@ -18,6 +16,8 @@
     callToAction = "Start a conversation",
     email = "hello@stussysenik.com",
   }: Props = $props()
+
+  const aboutHtml = content.pages?.about?.html || ""
 </script>
 
 <svelte:head>
@@ -27,12 +27,14 @@
 <Section type="gifts" border="none">
   <div class="content-max">
     <div class="max-w-2xl mx-auto">
-      <!-- About the agency -->
       <div class="mb-16">
-        <Markdown content={manifesto || aboutRaw} />
+        {#if manifesto}
+          <Markdown html={manifesto} class="max-w-none" />
+        {:else}
+          <Markdown html={aboutHtml} class="max-w-none" />
+        {/if}
       </div>
 
-      <!-- Contact CTA -->
       <div class="border-t border-border pt-10 text-center">
         <h2 class="font-display text-3xl font-700 text-ink mb-4">
           {title}

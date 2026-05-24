@@ -1,4 +1,4 @@
-import { Schema, Either } from "effect"
+import { Schema, Either, ParseResult } from "effect"
 
 // ─── AST Layout Variants ───────────────────────────────────────
 
@@ -160,11 +160,11 @@ export type RuntimeConfig = Schema.Schema.Type<typeof RuntimeConfig>
 
 // ─── Validation Helpers ────────────────────────────────────────
 
-export const validatePageData = (data: unknown): Either.Either<PageData, Schema.ParseError> =>
-  Schema.parseEither(PageData)(data)
+export const validatePageData = (data: unknown): Either.Either<PageData, ParseResult.ParseError> =>
+  Schema.decodeUnknownEither(PageData)(data)
 
-export const validateRuntimeConfig = (data: unknown): Either.Either<RuntimeConfig, Schema.ParseError> =>
-  Schema.parseEither(RuntimeConfig)(data)
+export const validateRuntimeConfig = (data: unknown): Either.Either<RuntimeConfig, ParseResult.ParseError> =>
+  Schema.decodeUnknownEither(RuntimeConfig)(data)
 
-export const validateNavigationState = (data: unknown): Either.Either<NavigationState, Schema.ParseError> =>
-  Schema.parseEither(NavigationState)(data)
+export const validateNavigationState = (data: unknown): Either.Either<NavigationState, ParseResult.ParseError> =>
+  Schema.decodeUnknownEither(NavigationState)(data)

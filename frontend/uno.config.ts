@@ -1,8 +1,10 @@
 import { defineConfig, presetUno, presetTypography } from "unocss"
+import presetAttributify from "@unocss/preset-attributify"
 
 export default defineConfig({
   presets: [
     presetUno(),
+    presetAttributify(),
     presetTypography(),
   ],
 
@@ -46,13 +48,13 @@ export default defineConfig({
     {
       getCSS: () => `
         *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-        html { 
+        html {
           background: oklch(0.985 0.003 95);
           color: oklch(0.12 0.01 95);
           -webkit-font-smoothing: antialiased;
           -moz-osx-font-smoothing: grayscale;
         }
-        body { 
+        body {
           font-family: 'Satoshi', system-ui, sans-serif;
           font-size: 1rem;
           line-height: 1.6;
