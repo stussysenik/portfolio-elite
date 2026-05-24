@@ -31,23 +31,23 @@
 ## Phase 1: Laravel Backend
 
 ### Scaffold
-- [ ] Create Laravel project: `composer create-project laravel/laravel backend`
-- [ ] Configure PostgreSQL connection
-- [ ] Configure Vite + Laravel integration
+- [x] Create project structure: `composer.json`, `artisan`, `bootstrap/app.php`, `public/index.php`
+- [x] Configure PostgreSQL connection in `config/database.php`
+- [x] Configure CORS for Vite dev server (localhost:5173)
 
-### Models + Migrations (28 tables)
-- [ ] Content models (12): CvProfile, CvEntry, CvSection, CvLanguage, WorksEntry, AcademicEntry, TalksEntry, BlogPost, GalleryItem, MinorEntry, LabEntry, HeroCaseStudy, LikesCategory
-- [ ] Config models (8): SiteConfig, HeroConfig, TerminalConfig, OsConfig, ProcessConfig, GiftsConfig, Theme, FeatureFlag
-- [ ] Meta models (6): SectionRegistry, Page, DisplayConfig, ThumbnailConfig, AdminHistory, CvSection
-- [ ] Media models (4): MediaAsset, PhotoCollection, GithubProject, ProjectShowcase
+### Migrations (28 tables) — `database/migrations/`
+- [x] Content (12): cv_profile, cv_entries, cv_sections, cv_languages, works_entries, academic_entries, talks_entries, blog_posts, gallery_items, minor_entries, lab_entries, hero_case_studies, likes_categories
+- [x] Config (8): site_config, hero_config, terminal_config, os_config, process_config, gifts_config, themes, feature_flags
+- [x] Meta (6): section_registry, pages, display_config, thumbnail_config, admin_history
+- [x] Media (4): media_assets, photo_collections, github_projects, project_showcases
 
-### API Routes (18 endpoints)
-- [ ] Port all GET routes from Phoenix DataController
-- [ ] Add Inertia page responses (or keep pure JSON)
-- [ ] Wire to frontend stores
+### API Routes (16 endpoints) — `routes/api.php`
+- [x] Port all GET routes from Phoenix DataController to `Api\DataController`
+- [x] Health check endpoint
+- [x] Configure Sanctum for stateful API auth (ready for admin)
 
 ### Seeds
-- [ ] Port `priv/repo/seeds.exs` data to Laravel seeders
+- [x] Port `priv/repo/seeds.exs` data to `DatabaseSeeder.php`
 - [ ] Connection to Sanity for live content pull (optional)
 
 ---
