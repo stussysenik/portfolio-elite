@@ -1,5 +1,5 @@
 // API client — fetches data from backend at /api/*
-// In dev, Vite proxies /api to localhost:4000
+// In dev, Vite proxies /api to localhost:8000 (Laravel)
 import { Schema, Either, ParseResult } from "effect"
 
 const BASE = "/api"
