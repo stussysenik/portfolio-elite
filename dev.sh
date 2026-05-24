@@ -12,9 +12,9 @@ echo -e "${CYAN}━━━ Portfolio Elite Dev ━━━${NC}"
 cleanup() { kill 0; }
 trap cleanup EXIT INT TERM
 
-# Start Phoenix backend
-echo -e "${GREEN}[be] Starting Phoenix on :4000...${NC}"
-cd "$ROOT/backend" && mix phx.server &
+# Start Laravel backend
+echo -e "${GREEN}[be] Starting Laravel on :8000...${NC}"
+cd "$ROOT/backend" && php artisan serve --port=8000 &
 BE_PID=$!
 sleep 2
 
@@ -24,7 +24,7 @@ cd "$ROOT/frontend" && npx vite --host &
 FE_PID=$!
 
 echo ""
-echo -e "${GREEN}Backend:  http://localhost:4000${NC}"
+echo -e "${GREEN}Backend:  http://localhost:8000${NC}"
 echo -e "${CYAN}Frontend: http://localhost:5173${NC}"
 echo ""
 

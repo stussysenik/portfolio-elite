@@ -46,6 +46,10 @@
 - [x] Health check endpoint
 - [x] Configure Sanctum for stateful API auth (ready for admin)
 
+### Vite Proxy
+- [x] Update Vite config to proxy /api → localhost:8000 (was :4000)
+- [x] Update dev.sh to start Laravel instead of Phoenix
+
 ### Seeds
 - [x] Port `priv/repo/seeds.exs` data to `DatabaseSeeder.php`
 - [ ] Connection to Sanity for live content pull (optional)
